@@ -1,8 +1,8 @@
 class Tzbuddy < Formula
   desc "Simple cli to visualize times in different timezones"
   homepage "https://github.com/gbagnoli/tzbuddy.rs"
-  url "https://github.com/gbagnoli/tzbuddy.rs/archive/refs/tags/v0.5.4.tar.gz"
-  sha256 "be0a0d454204559bc4c34f9adb7f09dece71bdb0587f32985e3703b30aad7c02"
+  url "https://github.com/gbagnoli/tzbuddy.rs/archive/refs/tags/v0.5.7.tar.gz"
+  sha256 "a0093c8c00518dcd1ce18d4147557f4311e804f9cedba1777564563ca3d92378"
   license "MIT"
   head "https://github.com/gbagnoli/tzbuddy.rs.git", branch: "main"
 
