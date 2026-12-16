@@ -7,10 +7,10 @@ class Tzbuddy < Formula
   head "https://github.com/gbagnoli/tzbuddy.rs.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/gbagnoli/homebrew-tzbuddy/releases/download/tzbuddy-0.5.4"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "b6a3dd2deea551cd7a82964c3361b7a70f81b0ef96f1c216cb123bb4e61ff3f6"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6c80e8b20bda0dabf080a4a1997dcc1def4e8d096541c8d3de43b5eb765184e5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "1bf78b77999fbef457f3612927d2648d9f203121b1d7eae2d96da1c24ee7b1ca"
+    root_url "https://github.com/gbagnoli/homebrew-tzbuddy/releases/download/tzbuddy-0.5.7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "c645d6fbefacdb23bd5640d4eb36c998291e7367a9f1c4e7729c21d07e45fd3f"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "fbbe625d677b508fcbe9290b22f5357cbe51f3761d5c252f167ab9c24dcc8693"
+    sha256 cellar: :any,                 x86_64_linux:  "027fe195eb5a22147b3945f5007221d2e50d737c6c48d9a5e9f37f68d46e08d6"
   end
 
   depends_on "rust" => :build
